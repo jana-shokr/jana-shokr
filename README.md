@@ -3,6 +3,6 @@
 
 <div align="center">
 
-Software Engineering · Artificial Intelligence · Research
+McGill · Software Engineering · Entrepreneurship Minor
 
 </div>
