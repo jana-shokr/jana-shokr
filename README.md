@@ -7,7 +7,8 @@
 McGill · Software Engineering · Entrepreneurship Minor
 
 [LinkedIn](https://www.linkedin.com/in/jana-shokr/) ·
-[Research Publication](https://arxiv.org/abs/2605.08165)
+[Research Portfolio](https://github.com/jana-shokr/research-portfolio) ·
+[Publication](https://arxiv.org/abs/2605.08165)
 
 </div>
 
